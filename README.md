@@ -627,17 +627,8 @@ SQLite does not require a separate database driver because `sqlite3` is included
 
 ---
 
-# 👩‍💻 Author
-
-**Sana Khurshid**
 
 Computer Science & Engineering — Data Science
-
-**GitHub:**
-[https://github.com/sanankhurshid0](https://github.com/sanankhurshid0)
-
-**LinkedIn:**
-[https://www.linkedin.com/in/sana-khurshid/](https://www.linkedin.com/in/sana-khurshid/)
 
 ---
 
