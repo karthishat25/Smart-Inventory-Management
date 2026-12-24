@@ -629,6 +629,7 @@ SQLite does not require a separate database driver because `sqlite3` is included
 
 
 Computer Science & Engineering — Data Science
+github:https://github.com/karthishat25/Smart-Inventory-Management
 
 ---
 
